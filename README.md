@@ -1,10 +1,41 @@
-# 散装酒馆
+# 散装酒馆 · 调酒师环球之旅
 
-[**打开酒单**](https://yangqichuan.github.io/midnight-mary/) · 手机和电脑都能玩。选「新酒」或「老朋友」筛选，拿不定主意就点「随机来一杯」。
+[**转动地球，开始闯关**](https://yangqichuan.github.io/midnight-mary/)　·　[**自由调酒**](https://yangqichuan.github.io/midnight-mary/#free)
 
-[![十四杯鸡尾酒](menu.png)](https://yangqichuan.github.io/midnight-mary/)
+从圣胡安飞到东京。14 个城市，14 杯酒，55 个小游戏关卡。拖动地球或点航线上的城市，选一站看酒。点地名可以读酒馆故事、查看出处。手机上相邻的点太近时，会出现可选的站点列表。
 
-14 杯酒，55 关。每关只有一次机会，手里有多少就能调多少。差 1 mL，客人也尝得出来。
+## 环球闯关
+
+- 每杯达到目标分就解锁下一站。达标得 1 星，85 分得 2 星，95 分得 3 星。成绩按每一杯的历史最佳计算，最多 42 星。
+- 每个小游戏一单只玩一次。手里有多少就调多少，提前交杯也会打分。重试从零开始，已到手的星星不会丢。
+- 通过东京的干马天尼后，填一个昵称就能领取 1200 × 1500 的调酒师通关证书。点「我的证书」可再下载、改署名，或看距离领证还有几站。
+- 进度和署名存在本浏览器，不跨设备同步。通关证书是游戏纪念品，编号仅供展示。
+- 自由调酒可以直接玩任意一杯，也能让酒馆随机挑一杯。单杯练习不计入主线。
+
+### 这杯酒为什么在这里
+
+地图选取与酒有关的城市，关联可能来自发源地、传说、早期记载或当地酒吧的演绎。站名旁的资料链接可以查看具体来历。
+
+| 章节 | 城市 | 鸡尾酒 | 过关 | 关联与资料 |
+| --- | --- | --- | ---: | --- |
+| 加勒比海 | 波多黎各 · 圣胡安 | 椰林飘香 | 50 分 | 发源城市 · [波多黎各旅游局](https://www.discoverpuertorico.com/article/pina-colada-through-bartenders-eyes) |
+| 加勒比海 | 古巴 · 圣地亚哥 | 代基里 | 52 分 | 酒名由来 · [Difford’s Guide](https://www.diffordsguide.com/g/1083/daiquiri-cocktail/story) |
+| 加勒比海 | 古巴 · 哈瓦那 | 莫吉托 | 54 分 | 酒馆轶事 · [Eater](https://www.eater.com/drinks/2015/12/9/9880450/hemingway-mojito-havana-myth) |
+| 北美公路 | 墨西哥 · 特基拉镇 | 帕洛玛 | 56 分 | 起源争议 · [Alcademics](https://alcademics.com/paloma-history-tracing-the-facts-and-fiction-about-this-tequila-cocktails-history/) |
+| 北美公路 | 墨西哥 · 恩塞纳达 | 玛格丽特 | 58 分 | 起源争议 · [Discover Baja](https://discoverbaja.com/2021/04/30/bajas-battle-over-the-birthplace-of-the-margarita/) |
+| 北美公路 | 美国 · 索萨利托 | 龙舌兰日出 | 60 分 | 经典演绎 · [Difford’s Guide](https://www.diffordsguide.com/cocktails/recipe/1935/tequila-sunrise) |
+| 北美公路 | 美国 · 沃基肖 | 威士忌酸 | 62 分 | 早期记载 · [Difford’s Guide](https://www.diffordsguide.com/g/1133/sour-cocktails/history) |
+| 横渡大西洋 | 美国 · 费城 | 三叶草俱乐部 | 64 分 | 酒名由来 · [Difford’s Guide](https://www.diffordsguide.com/cocktails/recipe/2344/clover-club) |
+| 横渡大西洋 | 美国 · 纽约 | 血腥玛丽 | 66 分 | 经典酒吧 · [纽约瑞吉酒店](https://www.marriott.com/en-us/hotels/nycxr-the-st-regis-new-york/dining/) |
+| 横渡大西洋 | 英国 · 伦敦 | 咖啡马提尼 | 68 分 | 早期版本 · [Difford’s Guide](https://www.diffordsguide.com/cocktails/recipe/2051/vodka-espresso) |
+| 横渡大西洋 | 法国 · 巴黎 | 边车 | 70 分 | 酒名传说 · [人头马](https://www.remymartin.com/en-us/cocktail-recipe/remy-sidecar/) |
+| 欧亚夜航 | 意大利 · 佛罗伦萨 | 内格罗尼 | 72 分 | 起源传说 · [金巴利](https://negroni.campari.com/negroni-recipes/negroni/) |
+| 欧亚夜航 | 意大利 · 威尼斯 | 阿佩罗气泡 | 74 分 | 流行之地 · [Aperol](https://www.aperol.com/faq/discover/) |
+| 欧亚夜航 | 日本 · 东京 | 干马天尼 | 78 分 | 名店演绎 · [东京中央区观光协会](https://tokuhain.chuo-kanko.or.jp/detail.php?id=6158) |
+
+地球采用 [Natural Earth](https://www.naturalearthdata.com/) 的陆地轮廓，经 [world-atlas](https://github.com/topojson/world-atlas) 与 [D3 Geo](https://d3js.org/d3-geo) 绘制。路线仅用于游戏。
+
+[![环球闯关地图](menu.png)](https://yangqichuan.github.io/midnight-mary/)
 
 ## 新酒
 
